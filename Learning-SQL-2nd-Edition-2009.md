@@ -19,4 +19,4 @@ The solution of the book is not full. Even the readers that have posted in the u
 
 Here is my full solution 
 
-`SELECT p.product_cd,a.cust_id,a.avail_balance FROM product p INNER JOIN account a ON p.product_cd=a.product_cd WHERE p.product_type_cd='ACCOUNT' ORDER BY p.product_cd, a.cust_id;`
+`SELECT p.product_cd,a.cust_id,a.avail_balance FROM product p INNER JOIN account a ON p.product_cd = a.product_cd WHERE p.product_type_cd = 'ACCOUNT' ORDER BY p.product_cd, a.cust_id;`
