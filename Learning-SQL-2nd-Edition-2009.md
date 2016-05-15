@@ -23,6 +23,10 @@ FROM Account
     INNER JOIN Transaction  ON Transaction.account_id = Account.account_id
   WHERE Account.cust_id = 1 AND Account.product_cd = 'CHK';` 
 
+The results are the same for both the above queries and they will look like this 
+|    978 | DBT         | 2004-01-22 |    100 |
+|    979 | CDT         | 2004-02-05 |     25 |
+
 
 ## CHAPTER 3
 
