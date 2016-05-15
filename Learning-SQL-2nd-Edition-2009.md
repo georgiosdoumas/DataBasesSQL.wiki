@@ -3,8 +3,24 @@ When studying the book , have a web browser on the page
 although sometimes the readers complain about things that have been fixed , or they just state things wrong!
 
 ## CHAPTER 2
-### SQL Examples 
+#### SQL Examples 
 page 10 
+The example given uses aliases that is too much at this point for a beginner but also has some inconsistency
+when the reader uses the Figure 1-3 on page 4. So here is my version that really helps the reader at this point
+to get a good idea of what is going on
+`SELECT Transaction.txn_id, Transaction.txn_type_cd, Transaction.date, Transaction.amount
+FROM Customer 
+ INNER JOIN Account  ON Customer.cust_id = Account.cust_id
+ INNER JOIN Product  ON Product.product_cd = Account.product_cd
+ INNER JOIN Transaction  ON Transaction.account_id = Account.account_id
+WHERE Customer.fname = 'George' AND Customer.lname = 'Blake' AND Product.name = 'Checking';`
+
+Similarly the example at the top of page 11 should be 
+`SELECT Transaction.txn_id, Transaction.txn_type_cd, Transaction.date, Transaction.amount
+FROM Account 
+    INNER JOIN Transaction  ON Transaction.account_id = Account.account_id
+  WHERE Account.cust_id = 1 AND Account.product_cd = 'CHK';` 
+
 
 ## CHAPTER 3
 
