@@ -26,6 +26,7 @@ FROM Account
 The results are the same for both the above queries and they will look like this 
 
 `|    978 | DBT         | 2004-01-22 |    100 |`
+
 `|    979 | CDT         | 2004-02-05 |     25 |`
 
 
