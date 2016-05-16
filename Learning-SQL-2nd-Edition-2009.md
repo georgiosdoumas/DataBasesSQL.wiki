@@ -42,9 +42,24 @@ Here is something better
 `SELECT DISTINCT employee.emp_id,employee.fname,employee.lname,employee.title FROM account INNER JOIN employee ON employee.emp_id = account.open_emp_id ;`
 
 ### Exercise 3-4
-The solution of the book is not full. Even the readers that have posted in the unconfirmed errata have not provided something good (as of May 2016).
+The solution of the book is not full. Even the readers that have posted in the unconfirmed errata have not provided the last part (as of May 2016).
+
 `SELECT p.product_cd,a.cust_id,a.avail_balance FROM product p INNER JOIN account a ON p.product_cd = a.product_cd WHERE p.product_type_cd = 'ACCOUNT';`
 
 Here is my full solution 
 
 `SELECT p.product_cd,a.cust_id,a.avail_balance FROM product p INNER JOIN account a ON p.product_cd = a.product_cd WHERE p.product_type_cd = 'ACCOUNT' ORDER BY p.product_cd, a.cust_id;`
+
+
+## CHAPTER 3
+
+### Exercise 4-2 
+The book on the solutions of appendix , does not remind the reader of the fact that the expression
+
+`account_id IN (101,103) AND NOT (txn_type_cd = 'DBT' OR amount > 100)`
+
+is equivalent to the 
+
+`account_id IN (101,103) AND (txn_type_cd != 'DBT' AND amount <= 100) ` 
+
+which is easier to follow logically . 
