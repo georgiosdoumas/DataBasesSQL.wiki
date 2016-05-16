@@ -30,6 +30,7 @@ The results are the same for both the above queries and they will look like this
 `|    979 | CDT         | 2004-02-05 |     25 |`
 
 
+
 ## CHAPTER 3
 
 ### Exercise 3-3
@@ -51,7 +52,8 @@ Here is my full solution
 `SELECT p.product_cd,a.cust_id,a.avail_balance FROM product p INNER JOIN account a ON p.product_cd = a.product_cd WHERE p.product_type_cd = 'ACCOUNT' ORDER BY p.product_cd, a.cust_id;`
 
 
-## CHAPTER 3
+
+## CHAPTER 4
 
 ### Exercise 4-2 
 The book on the solutions of appendix , does not remind the reader of the fact that the expression
